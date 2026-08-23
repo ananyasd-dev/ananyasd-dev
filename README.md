@@ -38,6 +38,11 @@ A women's safety dashboard combining historical crime data with ML-driven threat
 **Tech:** Python, Streamlit, scikit-learn, PyTorch, Sentence-Transformers
 **Live demo:** [render.com link](https://hackathon1-687i.onrender.com)
 
+### 🔹[RetailPulse AI](
+  An AI-powered retail intelligence and customer segmentation dashboard that provides predictive analytics, behavior modeling, and data-driven insights.
+  **Tech:** Python, Streamlit, Pandas, Scikit-Learn. 
+  **Live demo:** [Streamlit app link](https://retailpulse-ai.streamlit.app)
+
 ---
 
 ## Let's Connect
