@@ -1,6 +1,6 @@
 # Hi, I'm Ananya 👋
 
-Full-stack + AI engineer. I build and ship ML-powered web apps — from resume-job matching with vector search to safety-focused data dashboards.
+Full-stack + AI engineer. I build and ship ML-powered web apps.
 
 Currently exploring: vector search, embedding models, LLM evaluation pipelines, and safety/social-impact applications of AI.
 
@@ -11,6 +11,8 @@ Currently exploring: vector search, embedding models, LLM evaluation pipelines, 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 **ML / AI**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
