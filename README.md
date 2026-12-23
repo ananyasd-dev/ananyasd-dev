@@ -30,6 +30,22 @@ Currently exploring: vector search, embedding models, LLM evaluation pipelines, 
 
 ## Featured Projects
 
+### 🔹 [Smart Agricultural Advisory & Assistance System](https://github.com/ananyasd-dev/smart-agricultural-advisory-system)
+
+A multilingual, AI-powered agricultural support platform designed to help farmers with plant disease detection, crop advisory, weather updates, and government scheme information. Supports Paddy, Banana, Ragi, and Coconut through external AI services and local TensorFlow models.
+
+**Key Features:**
+- AI-assisted plant disease detection for four crops.
+- AI-powered agricultural advisory using Groq API.
+- Weather updates and rule-based risk alerts.
+- Farmer authentication and profile management.
+- Government schemes information.
+- English, Kannada, Tamil, and Telugu language support.
+
+**Tech:** React.js, Node.js, Express.js, MongoDB, JWT, Python, TensorFlow/Keras, Kindwise Crop Health API, Plant.id API, Groq API, OpenWeather API.
+
+**Source Code:** [GitHub Repository](https://github.com/ananyasd-dev/smart-agricultural-advisory-system)
+
 ### 🔹 [Automated Talent Analyzer](https://github.com/ananyasd-dev/Automated-Talent-Analyzer)
 An AI-powered resume evaluation tool that matches candidate resumes against job descriptions using semantic similarity, and generates structured, LLM-scored skill-gap reports with personalized interview prep tips.
 **Tech:** Python, Streamlit, pdfminer, Sentence-Transformers (`all-mpnet-base-v2`), Groq API (`llama-3.3-70b-versatile`)
