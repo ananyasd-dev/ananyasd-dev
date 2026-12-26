@@ -44,6 +44,13 @@ Currently exploring: vector search, embedding models, LLM evaluation pipelines, 
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
+**DevOps & MLOps**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
+
 **Frameworks & Tools**
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
@@ -73,14 +80,26 @@ A multilingual, AI-powered agricultural support platform designed to help farmer
 
 **Source Code:** [GitHub Repository](https://github.com/ananyasd-dev/smart-agricultural-advisory-system)
 
+### 🔹 [DevOps Troubleshooting Assistant](https://github.com/ananyasd-dev/devops-rag-assistant)
+A RAG app that takes an error message, finds the matching troubleshooting note, and suggests a fix with its source. A trained model also predicts the error type.
+
+**Key Features:**
+- Note retrieval using TF-IDF, with fix suggestions from an LLM through the Groq API.
+- Error classification using Scikit-learn, with runs tracked in MLflow.
+- Separate FastAPI backend and Streamlit frontend.
+- GitHub Actions runs tests, an accuracy check, model training and a Docker image build on each push.
+
+**Tech:** Python, FastAPI, Streamlit, Scikit-learn, MLflow, Docker, GitHub Actions, Groq API (`openai/gpt-oss-120b`)  
+**Live demo:** [streamlit.app link](https://devops-rag-assistant-kscs62zxfntfdou7hnxjjm.streamlit.app)
+
 ### 🔹 [Automated Talent Analyzer](https://github.com/ananyasd-dev/Automated-Talent-Analyzer)
 An AI-powered resume evaluation tool that matches candidate resumes against job descriptions using semantic similarity, and generates structured, LLM-scored skill-gap reports with personalized interview prep tips.
-**Tech:** Python, Streamlit, pdfminer, Sentence-Transformers (`all-mpnet-base-v2`), Groq API (`llama-3.3-70b-versatile`)
+**Tech:** Python, Streamlit, pdfminer, Sentence-Transformers (`all-mpnet-base-v2`), Groq API (`llama-3.3-70b-versatile`)  
 **Live demo:** [streamlit.app link](https://automated-talent-analyzer-52wtvwmcjvgazfvsaqmpkj.streamlit.app/)
 
-### 🔹 [AlertHer](https://github.com/ananyasd-dev/https://github.com/lathish162/Hackathon1)
+### 🔹 [AlertHer](https://github.com/lathish162/Hackathon1)
 A women's safety dashboard combining historical crime data with ML-driven threat analysis — using semantic search over threat reports to surface patterns traditional keyword search misses.
-**Tech:** Python, Streamlit, scikit-learn, PyTorch, Sentence-Transformers
+**Tech:** Python, Streamlit, scikit-learn, PyTorch, Sentence-Transformers  
 **Live demo:** [render.com link](https://hackathon1-687i.onrender.com)
 
 ### 🔹[RetailPulse AI](https://github.com/ananyasd-dev/retailpulse-ai)
@@ -92,4 +111,4 @@ A women's safety dashboard combining historical crime data with ML-driven threat
 
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/ananya-s-d-497136307) · [Email](mailto:ananyasd368@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/ananya-s-d-497136307) · [Email](mailto:ananyasd368@gmail.com)
