@@ -21,6 +21,7 @@ Currently exploring: vector search, embedding models, LLM evaluation pipelines, 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![i18next](https://img.shields.io/badge/i18next-26A69A?style=flat&logo=i18next&logoColor=white)
 
 **Backend Development & Database**
 
@@ -76,7 +77,7 @@ A multilingual, AI-powered agricultural support platform designed to help farmer
 - Government schemes information.
 - English, Kannada, Tamil, and Telugu language support.
 
-**Tech:** React.js, Node.js, Express.js, MongoDB, JWT, Python, TensorFlow/Keras, Kindwise Crop Health API, Plant.id API, Groq API, OpenWeather API.
+**Tech:** React.js, i18next, Node.js, Express.js, MongoDB, JWT, Python, TensorFlow/Keras, Kindwise Crop Health API, Plant.id API, Groq API, OpenWeather API.
 
 **Source Code:** [GitHub Repository](https://github.com/ananyasd-dev/smart-agricultural-advisory-system)
 
